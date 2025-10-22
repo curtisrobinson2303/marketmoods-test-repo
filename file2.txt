@@ -1,0 +1,2 @@
+This is the second additional text file.
+Created to help with your git repository.

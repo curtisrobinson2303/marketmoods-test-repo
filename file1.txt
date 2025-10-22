@@ -1,0 +1,2 @@
+This is the first additional text file.
+It contains some sample content for demonstration purposes.
